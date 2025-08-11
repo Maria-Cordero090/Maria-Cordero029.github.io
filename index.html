@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Adivina el Número</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>🎯 Adivina el Número</h1>
+
+<!-- Selector de dificultad -->
+<label for="dificultad">Dificultad: </label>
+<select id="dificultad" onchange="cambiarDificultad()">
+    <option value="10">Fácil (1-10)</option>
+    <option value="50">Medio (1-50)</option>
+    <option value="100">Difícil (1-100)</option>
+</select>
+
+<p id="rango-texto">Estoy pensando en un número del 1 al 10...</p>
+
+<input type="number" id="intento" placeholder="Tu número">
+<button onclick="comprobar()">Probar</button>
+
+<p id="mensaje"></p>
+<p id="intentos">Intentos: 0</p>
+<div class="links">
+            <a href="ranking.php" target="_blank">Ver ranking</a>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
